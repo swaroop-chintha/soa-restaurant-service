@@ -1,0 +1,16 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# Eclipse / IDE metadata
+.metadata/
+.settings/
+.classpath
+.project
+.factorypath
+*.DS_Store
+
+# Logs
+*.log
